@@ -1,0 +1,14 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+
+# Test results
+test_results/qa_test.log
+test_results/qa_report.json
+
+# OS
+.DS_Store
+Thumbs.db
